@@ -1,0 +1,5 @@
+streamlit
+pandas
+numpy
+scikit-learn #(to train the model)
+deep-translator # (to translate the input text to English if it's in another language)
